@@ -10,10 +10,10 @@ Este repositorio contiene ejercicios organizados por lenguaje, como parte de mi 
 - (Próximamente) **CSS**, **JavaScript** y más.
 
 ## Progreso
-- ✔️ Java: ejercicios básicos de condicionales.
-- ✔️ HTML: primeras estructuras con etiquetas comunes.
-- 🔜 CSS: estilos y diseño.
-- 🔜 JavaScript: lógica en el navegador.
+-  Java: ejercicios básicos de condicionales.
+-  HTML: primeras estructuras con etiquetas comunes.
+-  CSS: estilos y diseño.
+-  JavaScript: lógica en el navegador.
 
 
 
